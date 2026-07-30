@@ -44,6 +44,7 @@ if (accesoConcedido) {
 
     switch (opcion) {
       case "1":
+        alert("Tu saldo actual es de: $" + saldo);
         console.log(`Tu saldo actual es de $${saldo}`);
         historialMovimientos.push("Consulta de saldo");
         break;
@@ -52,6 +53,7 @@ if (accesoConcedido) {
         const monto = Number(prompt("¿Cuánto querés depositar?"));
         if (monto > 0) {
           saldo += monto;
+          alert("Deposito exitoso. Nuevo saldo: $" + saldo);
           console.log(`Depósito exitoso. Nuevo saldo: $${saldo}`);
           historialMovimientos.push(`Depósito de $${monto}`);
         } else {
@@ -68,6 +70,7 @@ if (accesoConcedido) {
           console.log("Fondos insuficientes.");
         } else {
           saldo -= monto;
+          alert("Retiro exitoso. Nuevo saldo: $" + saldo);
           console.log(`Retiro exitoso. Nuevo saldo: $${saldo}`);
           historialMovimientos.push(`Retiro de $${monto}`);
         }
